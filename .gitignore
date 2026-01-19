@@ -1,0 +1,59 @@
+# .gitignore for RL_demo
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project-specific
+logs/
+models/*.zip
+models/checkpoints/*.zip
+*.tmp
+outputs/
+
+# TensorBoard
+runs/
+tensorboard_logs/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Keep these directories but ignore their contents
+!logs/.gitkeep
+!models/.gitkeep
+!models/checkpoints/.gitkeep
