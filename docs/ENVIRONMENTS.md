@@ -4,18 +4,6 @@
 
 ### ✅ Working Environments (Recommended)
 
-#### CartPole-v1
-- **Task**: Balance a pole on a moving cart
-- **Observation**: Cart position, velocity, pole angle, pole angular velocity
-- **Actions**: Push left or right (2 discrete actions)
-- **Reward**: +1 per step balanced (max 500)
-- **Difficulty**: Easy
-- **Best PPO Performance**: ~500 reward
-
-```bash
-python environments/visualize_raw.py
-```
-
 #### MountainCar-v0
 - **Task**: Drive a car up a hill with insufficient power
 - **Observation**: Car position, velocity
@@ -80,7 +68,7 @@ python environments/visualize_space_invaders.py
 ### 🎮 Discrete vs Continuous Actions
 
 **Discrete Actions** (easier to start):
-- CartPole, MountainCar, LunarLander, Acrobot, Atari
+MountainCar, LunarLander, Acrobot, Atari
 
 **Continuous Actions** (more realistic):
 - Pendulum, BipedalWalker, most robotics tasks
@@ -89,7 +77,6 @@ python environments/visualize_space_invaders.py
 
 | Goal | Environment | Difficulty |
 |------|-------------|-----------|
-| Learn basics | CartPole-v1 | Easy ⭐ |
 | Hard exploration problem | MountainCar-v0 | Hard ⭐⭐⭐ |
 | Practical landing task | LunarLander-v3 | Medium ⭐⭐ |
 | Physics simulation | Acrobot-v1 | Medium ⭐⭐ |

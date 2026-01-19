@@ -16,11 +16,9 @@ RL_demo/
 │   └── analysis.ipynb                 # Data analysis & visualization
 ├── models/                            # Trained model checkpoints
 │   ├── ppo_mountain_car.zip
-│   ├── ppo_cartpole.zip
 │   └── checkpoints/                   # Training checkpoints
 ├── logs/                              # TensorBoard logs
 │   ├── PPO_Cartpole_Run1_1/
-│   └── PPO_Cartpole_Run1_2/
 ├── scripts/                           # Main training/visualization scripts
 │   ├── train_mountain_car.py
 │   ├── continue_training_mountain_car.py
@@ -64,7 +62,6 @@ tensorboard --logdir=logs --port=6006
 | Environment | Status | Best Reward | Notes |
 |-----------|--------|------------|-------|
 | MountainCar-v0 | ✅ Working | -152 | Improved from -200 |
-| CartPole-v1 | ✅ Working | ~200 | Baseline trained |
 | Acrobot-v1 | ✅ Working | Variable | Swing-up task |
 | LunarLander-v3 | ✅ Working | Variable | Landing task |
 | BipedalWalker-v3 | ❌ Box2D issues | N/A | Needs SWIG setup |
